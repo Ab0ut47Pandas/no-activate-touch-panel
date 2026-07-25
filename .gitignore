@@ -1,0 +1,22 @@
+# Visual Studio build output
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Debug symbols and logs
+*.pdb
+*.ilk
+*.log
+*.log.csv
+
+# OS/editor noise
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
